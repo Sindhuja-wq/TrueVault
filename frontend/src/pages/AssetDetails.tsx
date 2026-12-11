@@ -228,7 +228,7 @@ export default function AssetDetails() {
   };
 
   return (
-    <div className="max-w-5xl w-full min-w-0 space-y-6">
+    <div className="w-full min-w-0 space-y-6">
       <Link to="/dashboard" className="flex items-center text-sm text-text-secondary hover:text-text-primary transition-colors w-fit">
         <ArrowLeft className="w-4 h-4 mr-1.5" /> Back to Vault
       </Link>
@@ -266,7 +266,7 @@ export default function AssetDetails() {
         </div>
 
         {(downloadError || verifyError || verifyPresentation) && (
-          <div className="px-8 pt-6 space-y-3">
+          <div className="px-5 sm:px-8 pt-6 space-y-3">
             {downloadError && (
               <div role="alert" className="p-3.5 rounded-xl bg-red-50 border border-red-200 text-xs text-red-700 flex items-center justify-between gap-3">
                 <span><strong>Download failed:</strong> {downloadError}</span>
